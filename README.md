@@ -10,11 +10,15 @@ Demo: http://todoism.helloflask.com
 
 ## Installation
 
-clone:
-```
-$ git clone https://github.com/greyli/todoism.git
-$ cd todoism
-```
+ Step-by-Step Setup (Mac/Linux)
+
+If you are new to Flask or Python projects, follow these steps:
+
+Clone the Repository**
+   ```bash
+   git clone https://github.com/greyli/todoism.git
+   cd todoism
+   
 create & activate virtual env then install dependency:
 
 with venv/virtualenv + pip:
